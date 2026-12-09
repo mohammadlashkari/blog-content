@@ -13,3 +13,5 @@ feeds:
     url: https://go.dev/blog/feed.atom
   - name: Julia Evans
     url: https://jvns.ca/atom.xml
+  - name: John Arundel
+    url: https://feeds.feedburner.com/bitfieldconsulting
